@@ -232,3 +232,17 @@ Very clean inverter → low THD, PF≈1.
 ### Toaster
 Pure resistive heating element.
 Similar to variable resistive but fixed higher power.
+
+## What Is A Window?
+A small slice of time (20 rows = 4 seconds) extracted 
+from the ON phase of an appliance.
+
+Instead of taking 1 snapshot, we take 10 random snapshots
+from different parts of the ON phase:
+
+Why 10 windows?
+1 sample  → model sees fridge once  → learns poorly
+10 samples → model sees fridge 10x  → learns pattern better
+
+This is called data augmentation.
+14 samples → 140 samples using windows.
