@@ -1,0 +1,17 @@
+event_index;time_s;delta_p;direction;true_label
+99;19.8;496.06;ON;variable_resistive
+399;79.8;-502.26;OFF;variable_resistive
+599;119.8;138.9;ON;hairdryer
+899;179.8;-140.12;OFF;hairdryer
+1599;319.8;2000.02;ON;washing_machine
+1899;379.8;-2006.12;OFF;washing_machine
+2099;419.8;354.75;ON;fridge
+2324;464.8;-147.44;OFF;fridge
+2774;554.8;343.17;ON;fridge
+2999;599.8;-145.5;OFF;fridge
+3449;689.8;352.95;ON;fridge
+3674;734.8;-146.68;OFF;fridge
+4099;819.8;1399.34;ON;ev
+4399;879.8;-1406.9;OFF;ev
+5999;1199.8;1384.88;ON;toaster
+6299;1259.8;-1391.54;OFF;toaster
